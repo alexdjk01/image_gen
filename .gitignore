@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+virtualenv/
+.env/
+*.log
+.png
+
+# IDEs
+.vscode/
+.idea/
+
+*.safetensors
+*.pt
+*.bin
+outputs/
+models/*
