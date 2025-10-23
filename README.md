@@ -175,3 +175,32 @@ Other versions (3.10 or 3.12) may work but are not guaranteed.
 ├── requirements.txt                 # Dependencies
 └── README.md                        # Setup and usage guide
 ```
+
+## Safe-flux.py
+
+##  Dependencies
+
+Make sure your **virtual environment (venv)** is activated, then install:
+
+```
+# PyTorch with CUDA 12.4 (GPU version)
+pip install --index-url https://download.pytorch.org/whl/cu124 torch torchvision torchaudio
+
+# Required libraries
+pip install diffusers>=0.31.0 transformers>=4.44 accelerate regex requests safetensors pillow sentencepiece protobuf
+
+# (Optional) xFormers – for more memory-efficient attention on GPU
+pip install xformers==0.0.27.post1 -f https://download.pytorch.org/whl/cu124
+```
+
+Ensure Ollama is running locally (default http://127.0.0.1:11434):
+```
+ollama serve
+ollama pull granite3-guardian
+ollama pull llama-guard3
+```
+
+
+
+
+
